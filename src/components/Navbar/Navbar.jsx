@@ -3,7 +3,7 @@ import applogo from "../../assets/applogo.png";
 
 const Navbar = () => {
     return (
-        <div className="navbar bg-base-100 shadow-sm md:px-3">
+        <div className="navbar bg-base-100 shadow-sm md:px-3 fixed top-0 left-0 w-full z-50 ">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

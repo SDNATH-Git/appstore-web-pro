@@ -67,7 +67,7 @@ const AppDetails = () => {
     }
 
     return (
-        <div className="w-11/12 mx-auto my-12 p-6 bg-white rounded-xl shadow-lg border-2 border-gray-300 space-y-6">
+        <div className="w-11/12 mx-auto my-12 p-6 bg-white rounded-xl shadow-lg border-2 border-gray-300 space-y-6 mt-24">
             <img src={app.banner} alt={app.name} className="w-full h-[300px] rounded-lg object-cover" />
             <p className="border-1 border-dashed"></p>
 

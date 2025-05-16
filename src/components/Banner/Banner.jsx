@@ -5,8 +5,8 @@ import Banner3 from "../../assets/Banner3.png";
 
 const Banner = () => {
     return (
-        <div className="carousel w-full md:my-8 my-4">
-            <div id="slide1" className="carousel-item relative w-full">
+        <div className="carousel w-full md:my-8 my-4 pt-20  ">
+            <div id="slide1" className="carousel-item relative w-full scroll-mt-20">
                 <img
                     src={Banner1}
                     className="w-full md:h-80 h-36" />
@@ -15,7 +15,7 @@ const Banner = () => {
                     <a href="#slide2" className="btn btn-circle">❯</a>
                 </div>
             </div>
-            <div id="slide2" className="carousel-item relative w-full">
+            <div id="slide2" className="carousel-item relative w-full scroll-mt-20">
                 <img
                     src={Banner2}
                     className="w-full md:h-80 h-36" />
@@ -24,7 +24,7 @@ const Banner = () => {
                     <a href="#slide3" className="btn btn-circle">❯</a>
                 </div>
             </div>
-            <div id="slide3" className="carousel-item relative w-full">
+            <div id="slide3" className="carousel-item relative w-full scroll-mt-20">
                 <img
                     src={Banner3}
                     className="w-full md:h-80 h-36" />
@@ -33,7 +33,7 @@ const Banner = () => {
                     <a href="#slide4" className="btn btn-circle">❯</a>
                 </div>
             </div>
-            <div id="slide4" className="carousel-item relative w-full">
+            <div id="slide4" className="carousel-item relative w-full scroll-mt-20">
                 <img
                     src={Banner1}
                     className="w-full md:h-80 h-36" />
