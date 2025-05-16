@@ -1,0 +1,279 @@
+[
+    {
+      "id": "app001",
+      "name": "Programming Hero",
+      "developer": "Programming Hero Ltd.",
+      "thumbnail": "https://i.ibb.co/cSZ8cFm8/image.png",
+      "banner": "https://i.ibb.co/3mqjCKhp/image.png",
+      "downloads": 3500000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+      "features": [
+        "Interactive coding lessons",
+        "Real-world projects",
+        "Gamified learning experience"
+      ],
+      "reviews": [
+        {
+          "user": "coder_nadia",
+          "rating": 5,
+          "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+        }
+      ]
+    },
+    {
+      "id": "app002",
+      "name": "Khan Academy",
+      "developer": "Khan Academy Inc.",
+      "thumbnail": "https://i.ibb.co/6RDmYC1s/image.png",
+      "banner": "https://i.ibb.co/bgcDPywT/image.png",
+      "downloads": 10000000,
+      "category": "Education",
+      "rating": 4.9,
+      "description": "Khan Academy offers practice exercises, instructional videos, and a personalized learning dashboard.",
+      "features": [
+        "Free education",
+        "Subjects from math to history",
+        "Personalized learning"
+      ],
+      "reviews": [
+        {
+          "user": "learner_22",
+          "rating": 5,
+          "comment": "Amazing content and completely free. Helped me a lot!"
+        }
+      ]
+    },
+    {
+      "id": "app003",
+      "name": "Duolingo",
+      "developer": "Duolingo Inc.",
+      "thumbnail": "https://i.ibb.co/GffjVKmw/image.png",
+      "banner": "https://i.ibb.co/xtH1CBHP/image.png",
+      "downloads": 15000000,
+      "category": "Education",
+      "rating": 4.7,
+      "description": "Learn languages in a fun way. Duolingo gamifies language learning with short lessons and rewards.",
+      "features": [
+        "Multiple language options",
+        "Daily goals",
+        "Speaking practice"
+      ],
+      "reviews": [
+        {
+          "user": "polyglot_guy",
+          "rating": 4,
+          "comment": "Great for beginners. Fun and addictive!"
+        }
+      ]
+    },
+    {
+      "id": "app004",
+      "name": "Notion",
+      "developer": "Notion Labs Inc.",
+      "thumbnail": "https://i.ibb.co/Q3JhKHMT/image.png",
+      "banner": "https://i.ibb.co/2002NMXW/image.png",
+      "downloads": 7000000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Notion is an all-in-one workspace where you can write, plan, collaborate, and get organized.",
+      "features": [
+        "Notes and documents",
+        "Databases and calendars",
+        "Collaboration tools"
+      ],
+      "reviews": [
+        {
+          "user": "productivemind",
+          "rating": 5,
+          "comment": "I use it for everything—journals, work, and project tracking!"
+        }
+      ]
+    },
+    {
+      "id": "app005",
+      "name": "Todoist",
+      "developer": "Doist Inc.",
+      "thumbnail": "https://i.ibb.co/TDCnCnsw/image.png",
+      "banner": "https://i.ibb.co/TDXML1f1/image.png",
+      "downloads": 5000000,
+      "category": "Productivity",
+      "rating": 4.5,
+      "description": "Todoist helps you organize tasks, set reminders, and stay productive every day.",
+      "features": [
+        "Task management",
+        "Due dates and priorities",
+        "Cross-platform sync"
+      ],
+      "reviews": [
+        {
+          "user": "organizer_jane",
+          "rating": 4,
+          "comment": "Helps me stay on top of my tasks without stress."
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "Trello",
+      "developer": "Atlassian",
+      "thumbnail": "https://i.ibb.co/5hc1924X/image.png",
+      "banner": "https://i.ibb.co/xtW2bdzv/image.png",
+      "downloads": 8000000,
+      "category": "Productivity",
+      "rating": 4.4,
+      "description": "Trello uses boards, lists, and cards to help you organize and prioritize your projects.",
+      "features": [
+        "Drag-and-drop task cards",
+        "Team collaboration",
+        "Checklists and labels"
+      ],
+      "reviews": [
+        {
+          "user": "board_boss",
+          "rating": 4,
+          "comment": "Simple and effective for team planning!"
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "Subway Surfers",
+      "developer": "SYBO Games",
+      "thumbnail": "https://i.ibb.co/QyGBq50/image.png",
+      "banner": "https://i.ibb.co/FkQV8YWY/image.png",
+      "downloads": 2000000000,
+      "category": "Gaming",
+      "rating": 4.6,
+      "description": "Join the chase in Subway Surfers. Dash as fast as you can, dodge the oncoming trains!",
+      "features": [
+        "Colorful graphics",
+        "Hoverboard surfing",
+        "Daily challenges"
+      ],
+      "reviews": [
+        {
+          "user": "runner_z",
+          "rating": 5,
+          "comment": "Addictive game and fun graphics!"
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "Candy Crush Saga",
+      "developer": "King",
+      "thumbnail": "https://i.ibb.co/4g79Qvzt/image.png",
+      "banner": "https://i.ibb.co/Lzt3W0pD/image.png",
+      "downloads": 1000000000,
+      "category": "Gaming",
+      "rating": 4.5,
+      "description": "Switch and match candies in this tasty puzzle adventure to progress to the next level.",
+      "features": [
+        "Thousands of levels",
+        "Tasty graphics",
+        "Fun boosters"
+      ],
+      "reviews": [
+        {
+          "user": "sweettooth",
+          "rating": 4,
+          "comment": "Been playing for years—still love it!"
+        }
+      ]
+    },
+    {
+      "id": "app009",
+      "name": "Clash of Clans",
+      "developer": "Supercell",
+      "thumbnail": "https://i.ibb.co/35cBpr2C/image.png",
+      "banner": "https://i.ibb.co/V0Cm7hY7/image.png",
+      "downloads": 100000000,
+      "category": "Gaming",
+      "rating": 4.8,
+      "description": "Join millions of players worldwide in this epic strategy game. Build your village, raise a clan, and compete!",
+      "features": [
+        "Clan wars",
+        "Troop upgrades",
+        "Epic battles"
+      ],
+      "reviews": [
+        {
+          "user": "chief_max",
+          "rating": 5,
+          "comment": "Tons of fun and very strategic. Highly addictive."
+        }
+      ]
+    },
+    {
+      "id": "app010",
+      "name": "Elevate",
+      "developer": "Elevate Labs",
+      "thumbnail": "https://i.ibb.co/JwgT816x/image.png",
+      "banner": "https://i.ibb.co/nNP0cyZC/image.png",
+      "downloads": 3000000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Elevate is a brain training program designed to improve focus, processing speed, and more.",
+      "features": [
+        "35+ brain games",
+        "Daily training",
+        "Performance tracking"
+      ],
+      "reviews": [
+        {
+          "user": "brainbuff",
+          "rating": 4,
+          "comment": "Improved my memory noticeably over time."
+        }
+      ]
+    },
+    {
+      "id": "app011",
+      "name": "Microsoft OneNote",
+      "developer": "Microsoft",
+      "thumbnail": "https://i.ibb.co/60HJjX4Y/image.png",
+      "banner": "https://i.ibb.co/6RmY9Mh9/image.png",
+      "downloads": 10000000,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Capture your thoughts, discoveries, and ideas and simplify planning with your digital notebook.",
+      "features": [
+        "Multimedia notes",
+        "Cloud sync",
+        "Collaboration support"
+      ],
+      "reviews": [
+        {
+          "user": "note_master",
+          "rating": 5,
+          "comment": "Best note-taking tool across devices."
+        }
+      ]
+    },
+    {
+      "id": "app012",
+      "name": "Minecraft",
+      "developer": "Mojang",
+      "thumbnail": "https://i.ibb.co/JwMQPB6q/image.png",
+      "banner": "https://i.ibb.co/RpzChKTh/image.png",
+      "downloads": 140000000,
+      "category": "Gaming",
+      "rating": 4.9,
+      "description": "Explore infinite worlds and build everything from the simplest homes to the grandest castles.",
+      "features": [
+        "Creative & survival mode",
+        "Multiplayer servers",
+        "Marketplace for skins and worlds"
+      ],
+      "reviews": [
+        {
+          "user": "blockbuilder",
+          "rating": 5,
+          "comment": "A world of endless creativity. The best game ever made!"
+        }
+      ]
+    }
+  ]
+  

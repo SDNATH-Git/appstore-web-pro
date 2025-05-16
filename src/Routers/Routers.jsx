@@ -2,7 +2,7 @@ import {
     createBrowserRouter,
 } from "react-router";
 import HomeLayout from "../Layout/HomeLayout";
-import Banner from "../components/Banner/Banner";
+import Home from "../components/Home/Home";
 
 const router = createBrowserRouter([
     {
@@ -11,11 +11,9 @@ const router = createBrowserRouter([
         children: [
             {
                 path: "",
-                Component: Banner,
+                Component: Home,
             },
-            {
 
-            }
         ]
     },
     {
