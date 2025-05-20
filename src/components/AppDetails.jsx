@@ -160,10 +160,6 @@ const AppDetails = () => {
                         {reviews.map((r, i) => (
                             <div key={i} className="border border-gray-100 p-3 shadow-xs rounded-2xl bg-gray-200">
                                 <div className="flex justify-between items-center py-4">
-                                    {/* <div className="flex items-center gap-2">
-                                        <img src={app.thumbnail} alt={app.name} className="w-10 h-10 rounded-full rounded-xl" />
-                                        <h1>Ajoy</h1>
-                                    </div> */}
                                     <div className="flex items-center gap-2">
                                         <img
                                             src={user?.photoURL || app.thumbnail}

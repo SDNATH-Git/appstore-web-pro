@@ -52,6 +52,10 @@ const router = createBrowserRouter([
             }
         ]
     },
+    {
+        path: "/*",
+        element: <div>Error 404</div>,
+    },
 
 ]);
 
