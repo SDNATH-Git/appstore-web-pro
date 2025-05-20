@@ -9,6 +9,7 @@ import Login from "../components/Login";
 import Register from "../components/Register";
 import PrevideRoute from "../components/Provider/PrevideRoute";
 import MyProfile from "../components/MyProfile";
+import ErrorPages from "../components/ErrorPages";
 
 const router = createBrowserRouter([
     {
@@ -54,7 +55,7 @@ const router = createBrowserRouter([
     },
     {
         path: "/*",
-        element: <div>Error 404</div>,
+        element: <ErrorPages></ErrorPages>,
     },
 
 ]);

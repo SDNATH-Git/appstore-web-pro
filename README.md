@@ -20,7 +20,7 @@ A modern React-based web application that showcases trending apps and category-w
 
 ## 🌐 Live URL
 
-🔗 [https://your-appstore.netlify.app]
+🔗 [https://app-store-2e979.web.app]
 
 ---
 

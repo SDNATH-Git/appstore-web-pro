@@ -1,5 +1,5 @@
 import React from 'react';
-import Banner1 from "../../assets/Banner1.jpg";
+import Banner1 from "../../assets/Banner1.png";
 import Banner2 from "../../assets/Banner2.png";
 import Banner3 from "../../assets/Banner3.png";
 
