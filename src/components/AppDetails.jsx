@@ -1,8 +1,12 @@
-import React, { useEffect, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import { FaDownload, FaHourglassStart, FaRegStar, FaStar, FaStarHalfAlt } from "react-icons/fa";
 import { useParams } from "react-router-dom";
+import { AuthContext } from "./Provider/AuthProvider";
 
 const AppDetails = () => {
+
+    const { user } = useContext(AuthContext);
+
     const { id } = useParams();
     const [app, setApp] = useState(null);
     const [reviewText, setReviewText] = useState("");
@@ -156,10 +160,19 @@ const AppDetails = () => {
                         {reviews.map((r, i) => (
                             <div key={i} className="border border-gray-100 p-3 shadow-xs rounded-2xl bg-gray-200">
                                 <div className="flex justify-between items-center py-4">
-                                    <div className="flex items-center gap-2">
+                                    {/* <div className="flex items-center gap-2">
                                         <img src={app.thumbnail} alt={app.name} className="w-10 h-10 rounded-full rounded-xl" />
                                         <h1>Ajoy</h1>
+                                    </div> */}
+                                    <div className="flex items-center gap-2">
+                                        <img
+                                            src={user?.photoURL || app.thumbnail}
+                                            alt={user?.displayName || app.name}
+                                            className="w-10 h-10 rounded-xl object-cover"
+                                        />
+                                        <h1>{user?.displayName || 'Guest'}</h1>
                                     </div>
+
                                     <p className="text-yellow-400 font-bold flex items-center gap-1">Rating: {r.rating} <FaStar></FaStar></p>
                                 </div>
                                 <p className="border-1 border-dashed "></p>
