@@ -88,14 +88,24 @@ const AuthProvider = ({ children }) => {
         return createUserWithEmailAndPassword(auth, email, password);
     }
 
-    const Login = (email, password) => {
-        setLoading(true);
+    // const Login = (email, password) => {
+    //     setLoading(true);
+    //     return signInWithEmailAndPassword(auth, email, password);
+    // }
+
+    // const googleLogin = () => {
+    //     setLoading(true);
+    //     return signInWithPopup(auth, googleProvider);
+    // }
+
+    // Email/password login
+    const loginUser = (email, password) => {
         return signInWithEmailAndPassword(auth, email, password);
     }
 
+    // Google login
     const googleLogin = () => {
-        setLoading(true);
-        return signInWithPopup(auth, googleProvider);
+        return signInWithPopup(auth, provider);
     }
 
     const updateUser = (updatedata) => {
@@ -119,12 +129,14 @@ const AuthProvider = ({ children }) => {
         user,
         setUser,
         createUser,
-        Login,
+        loginUser,
         Logout,
         loading,
         setLoading,
         updateUser,
         googleLogin,
+
+
     };
 
     return (
