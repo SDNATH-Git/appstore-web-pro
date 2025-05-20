@@ -8,11 +8,14 @@ import {
   RouterProvider,
 } from "react-router";
 import router from './Routers/Routers.jsx';
+import AuthProvider from './components/Provider/AuthProvider.jsx';
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />
-  
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
+
   </StrictMode>,
 )

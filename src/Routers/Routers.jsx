@@ -4,6 +4,11 @@ import {
 import HomeLayout from "../Layout/HomeLayout";
 import Home from "../components/Home/Home";
 import AppDetails from "../components/AppDetails";
+import AuthLayout from "../Layout/AuthLayout";
+import Login from "../components/Login";
+import Register from "../components/Register";
+import PrevideRoute from "../components/Provider/PrevideRoute";
+import MyProfile from "../components/MyProfile";
 
 const router = createBrowserRouter([
     {
@@ -15,16 +20,39 @@ const router = createBrowserRouter([
                 Component: Home,
             },
             {
-                path: "/app/:id",
-                element: <AppDetails></AppDetails>,
-            }
 
+                path: "/app/:id",
+                element:
+                    <PrevideRoute>
+                        <AppDetails></AppDetails>
+                    </PrevideRoute>,
+
+            },
+            {
+                path: "/my-profile",
+                element:
+
+                    <PrevideRoute>
+                        <MyProfile></MyProfile>
+                    </PrevideRoute>
+            }
         ]
     },
     {
         path: "/auth",
-        element: <div>Auth section</div>,
-    }
+        element: <AuthLayout></AuthLayout>,
+        children: [
+            {
+                path: "/auth/Login",
+                element: <Login></Login>
+            },
+            {
+                path: "/auth/Register",
+                Component: Register,
+            }
+        ]
+    },
+
 ]);
 
 export default router;

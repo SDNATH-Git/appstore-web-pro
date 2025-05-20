@@ -3,7 +3,7 @@ import { FaFacebook, FaTwitter, FaGithub, FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
     return (
-        <footer className="bg-base-300 text-base-content mt-10 p-6 shadow-inner">
+        <footer className="bg-blue-500 text-base-content  p-6 shadow-inner text-white">
             <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
 
                 {/* App Info */}
